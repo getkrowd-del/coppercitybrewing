@@ -58,6 +58,9 @@ footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/cooperc
 .foot-form textarea{min-height:90px;resize:vertical}
 .foot-form button{border:0;font-family:inherit;cursor:pointer}
 .form-msg{color:#fff;margin-top:12px;display:none}
+.form-msg.err{color:#ffb4a2}
+.foot-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.foot-form button:disabled{opacity:.7;cursor:wait}
 .credit{font-size:12px;margin-top:20px;opacity:.9}
 .age{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
 .age.show{display:flex}
