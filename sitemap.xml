@@ -2,7 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://getkrowd-del.github.io/coppercitybrewing/videos/</loc>
-    <lastmod>2026-12-19T18:44:32.531Z</lastmod>
+    <lastmod>2026-12-19T19:12:58.711Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/coppercitybrewing/contact-us/</loc>
+    <lastmod>2026-12-19T18:53:32.010Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/coppercitybrewing/the-pinball-brewcade/</loc>
+    <lastmod>2026-12-19T18:44:38.257Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -26,11 +36,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://getkrowd-del.github.io/coppercitybrewing/the-pinball-brewcade/</loc>
-    <lastmod>2026-12-19T18:43:59.662Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://getkrowd-del.github.io/coppercitybrewing/menus/</loc>
     <lastmod>2026-12-19T18:43:53.494Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -43,11 +48,6 @@
   <url>
     <loc>https://getkrowd-del.github.io/coppercitybrewing/</loc>
     <lastmod>2026-12-19T18:43:40.294Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/coppercitybrewing/contact-us/</loc>
-    <lastmod>2026-12-19T18:43:34.297Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
