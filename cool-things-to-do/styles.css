@@ -33,7 +33,7 @@ img{max-width:100%;display:block}
 .menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
 
 /* Banner */
-.banner{position:relative;min-height:640px;display:flex;align-items:flex-end;padding:220px 40px 80px;color:#fff;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/49121Bikes_at_CCBC-1920w.jpg) center/cover no-repeat}
+.banner{position:relative;min-height:640px;display:flex;align-items:flex-end;padding:220px 40px 80px;color:#fff;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/49121Bikes_at_CCBC-1920w.png) center/cover no-repeat}
 .banner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.55) 50%,rgba(0,0,0,.88) 100%)}
 .banner-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
 .eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:14px;color:var(--copper-lt);margin-bottom:14px}
