@@ -1,0 +1,160 @@
+:root{--white:#fff;--grey:#d3d3d3;--copper:#975f35;--copper-dk:#663a1c;--copper-lt:#c98a55;--black:#000;--serif:"Droid Serif","PT Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--neon:"Monoton",var(--serif);--pixel:"Press Start 2P",monospace;--pink:#ff3cac;--cyan:#2de2ff;--lime:#7dff4d;--gold:#ffc93c;--orange:#ff8a3d;--violet:#a970ff;--night:#0b0710}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--black);font-size:16px;line-height:1.5;background:var(--night)}
+body.locked{overflow:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:200px;padding:16px 28px;background:linear-gradient(0deg,var(--copper-dk) 0%,var(--copper) 100%);color:#fff;text-decoration:none;font-size:18px;border-radius:1px;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.btn.neon{background:transparent;border:2px solid var(--cyan);color:#fff;box-shadow:0 0 12px rgba(45,226,255,.5),inset 0 0 12px rgba(45,226,255,.25)}
+.btn.neon:hover{background:rgba(45,226,255,.12)}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:50;padding:20px 40px;display:flex;align-items:center;gap:24px}
+.logo img{width:138px;height:auto}
+.nav{flex:1;display:flex;justify-content:center}
+.nav>ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.nav li{position:relative}
+.nav a,.nav button{display:block;padding:8px 15px;color:#fff;text-decoration:none;font-size:18px;letter-spacing:.03em;background:none;border:0;font-family:inherit;cursor:pointer;white-space:nowrap}
+.nav>ul>li>a span,.nav>ul>li>button span{position:relative;padding-bottom:4px}
+.nav>ul>li>a span:after,.nav>ul>li>button span:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav>ul>li>a:hover span:after,.nav>ul>li>a[aria-current] span:after{transform:scaleX(1)}
+.nav .caret{display:inline-block;width:8px;height:8px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(45deg);margin:0 0 4px 10px}
+.sub{list-style:none;position:absolute;top:100%;right:0;min-width:220px;background:#000;opacity:0;visibility:hidden;transform:translateY(-10px);transition:.2s}
+.has-sub:hover .sub,.has-sub:focus-within .sub,.has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+.sub li+li{border-top:1px solid #333}
+.sub a{padding:14px 18px}
+.sub a:hover{background:var(--copper)}
+.social{display:flex;gap:14px;align-items:center}
+.social a{display:flex;width:25px;height:25px;color:#fff;opacity:.95}
+.social a:hover{opacity:1;color:var(--grey)}
+.social svg{width:20px;height:20px;fill:currentColor;margin:auto}
+.menu-toggle{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:200px 24px 120px;color:#fff;overflow:hidden;background:#05030a url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/74671IMG_8447-1920w.jpg) 50% 100%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(169,112,255,.25),transparent 60%),linear-gradient(180deg,rgba(5,3,10,.75) 0%,rgba(5,3,10,.7) 50%,var(--night) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:1000px}
+.kicker{font-family:var(--pixel);font-size:13px;letter-spacing:.15em;color:var(--gold);text-shadow:0 0 8px rgba(255,201,60,.8)}
+.neon-title{font-family:var(--neon);font-weight:400;font-size:clamp(48px,11vw,150px);line-height:1;margin:22px 0 8px;color:#ffe7f6;text-shadow:0 0 6px #fff,0 0 14px var(--pink),0 0 32px var(--pink),0 0 64px var(--pink);animation:flicker 6s infinite}
+.neon-sub{font-family:var(--serif);text-transform:uppercase;letter-spacing:.2em;font-size:clamp(18px,2.6vw,30px);color:#e5fbff;text-shadow:0 0 8px var(--cyan),0 0 20px var(--cyan)}
+@keyframes flicker{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.55}}
+.hero p.lead{max-width:640px;margin:26px auto 0;font-size:19px;color:#ddd}
+.score{display:inline-flex;gap:18px;align-items:center;margin-top:34px;padding:14px 22px;border:2px solid rgba(255,201,60,.6);border-radius:6px;background:rgba(0,0,0,.55);box-shadow:0 0 18px rgba(255,201,60,.25)}
+.score small{font-family:var(--pixel);font-size:10px;color:#bbb;letter-spacing:.1em}
+.score b{font-family:var(--pixel);font-weight:400;font-size:20px;color:var(--gold);text-shadow:0 0 8px rgba(255,201,60,.9);min-width:160px;text-align:right}
+.hero .ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;font-family:var(--pixel);font-size:10px;color:#aaa;letter-spacing:.15em;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+
+/* MARQUEE */
+.marquee-wrap{background:var(--night);padding:20px 24px 70px}
+.marquee{position:relative;max-width:900px;margin:0 auto;padding:34px 30px;text-align:center;color:#fff;border-radius:14px;background:linear-gradient(180deg,#1a0f22,#120a18);border:3px solid #2a1a33}
+.marquee .bulbs{position:absolute;inset:8px;border-radius:10px;pointer-events:none;background:radial-gradient(circle,var(--gold) 0 3px,transparent 3.5px) 0 0/22px 22px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:6px;animation:chase 1s steps(2) infinite;opacity:.9}
+@keyframes chase{50%{background-position:11px 0}}
+.marquee h2{font-family:var(--pixel);font-weight:400;font-size:clamp(16px,2.6vw,26px);line-height:1.5;color:var(--lime);text-shadow:0 0 10px rgba(125,255,77,.8)}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-size:17px;color:#eee}
+.status i{width:11px;height:11px;border-radius:50%;background:#888}
+.status.on i{background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.7)}70%{box-shadow:0 0 0 12px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+/* LINEUP */
+.lineup{position:relative;padding:40px 40px 100px;color:#fff;background:var(--night)}
+.lineup:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(169,112,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(169,112,255,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.wrap{position:relative;max-width:1200px;margin:0 auto}
+.sec-title{text-align:center;margin-bottom:46px}
+.sec-title .kicker{display:block;margin-bottom:12px}
+.sec-title h2{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.5vw,52px);line-height:1.1}
+.sec-title p{color:#bbb;margin-top:10px;font-size:18px}
+.machines{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none}
+.machine{--c:var(--pink);position:relative;padding:26px 24px 24px;border-radius:12px;background:linear-gradient(160deg,#1b1124 0%,#0f0915 100%);border:2px solid var(--c);box-shadow:0 0 14px color-mix(in srgb,var(--c) 45%,transparent),inset 0 0 22px color-mix(in srgb,var(--c) 15%,transparent);overflow:hidden;transition:transform .25s,box-shadow .25s;opacity:0;transform:translateY(20px)}
+.machine.in{opacity:1;transform:none;transition:opacity .6s,transform .6s,box-shadow .25s}
+.machine:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 0 26px color-mix(in srgb,var(--c) 70%,transparent),inset 0 0 30px color-mix(in srgb,var(--c) 22%,transparent)}
+.machine:nth-child(6n+2){--c:var(--cyan)}.machine:nth-child(6n+3){--c:var(--lime)}.machine:nth-child(6n+4){--c:var(--gold)}.machine:nth-child(6n+5){--c:var(--orange)}.machine:nth-child(6n+6){--c:var(--violet)}
+.machine .num{font-family:var(--pixel);font-size:11px;letter-spacing:.12em;color:var(--c);text-shadow:0 0 8px var(--c)}
+.machine h3{font-family:var(--serif);font-weight:700;text-transform:uppercase;font-size:28px;line-height:1.1;margin:14px 0 10px;letter-spacing:.02em}
+.machine p{font-size:14px;color:#a99db3;letter-spacing:.08em;text-transform:uppercase}
+.machine svg{position:absolute;right:-14px;bottom:-14px;width:110px;height:110px;opacity:.16;fill:none;stroke:var(--c);stroke-width:3}
+.machine .ball{position:absolute;right:22px;top:24px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#bbb 45%,#555);box-shadow:0 0 8px rgba(255,255,255,.5)}
+
+/* MORE GAMES */
+.more{padding:0 40px 100px;background:var(--night);color:#fff}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.game{display:flex;gap:24px;align-items:center;padding:34px 30px;border-radius:12px;background:linear-gradient(160deg,#241912 0%,#150e0a 100%);border-top:3px solid var(--copper)}
+.game svg{flex:0 0 96px;width:96px;height:96px}
+.game h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:28px;line-height:1.1}
+.game p{color:#cbb9a8;margin-top:8px}
+
+/* PHOTO CTA */
+.cta{display:grid;grid-template-columns:1fr 1fr;background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) repeat;color:#fff}
+.cta .photo{min-height:480px;background:#1a120c url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/50057Pinball_Room.jpg) center/cover no-repeat}
+.cta .text{padding:80px 50px;display:flex;flex-direction:column;justify-content:center}
+.cta h2{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:40px;line-height:1.1}
+.cta hr{border:0;border-top:3px solid var(--copper);width:348px;max-width:100%;margin:20px 0 24px}
+.cta p{max-width:520px;margin-bottom:28px}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px}
+
+footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px;border-top:1px solid rgba(255,255,255,.15)}
+.foot{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.5fr 2fr;gap:40px;align-items:start}
+.foot .logo img{width:170px}
+.foot h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:16px;letter-spacing:.04em}
+.foot p{margin-bottom:12px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot .social{margin-top:14px}
+.foot strong{display:block}
+.foot-form input,.foot-form textarea,.foot-form select{width:100%;background:#fff;color:#000;border:0;border-bottom:1px solid #fff;font:inherit;padding:10px;margin-bottom:12px}
+.foot-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.foot-form label{font-size:14px;display:block;margin-bottom:4px}
+.foot-form textarea{min-height:90px;resize:vertical}
+.foot-form button{border:0;font-family:inherit;cursor:pointer}
+.form-msg{color:#fff;margin-top:12px;display:none}
+.form-msg.err{color:#ffb4a2}
+.foot-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.foot-form button:disabled{opacity:.7;cursor:wait}
+.credit{font-size:12px;margin-top:20px;opacity:.9}
+.age{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.age.show{display:flex}
+.age .card{display:flex;width:960px;max-width:95%;height:25rem;background:#fff;border-radius:10px;overflow:hidden}
+.age .txt{flex:1;padding:2em;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#1e2021}
+.age h3{font-family:var(--serif);font-size:26px;font-weight:400;margin-bottom:10px}
+.age .pic{flex:1;background:#e8e9e9 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/662475243_1278505557714097_8689622278060296995_n.jpg) center/cover}
+.age .choices{margin:18px 0}
+.age .choices button{background:var(--copper);color:#fefbf2;border:0;padding:.8em 1.5em;border-radius:5px;margin:.4em .3em;font-weight:700;font-family:inherit;cursor:pointer;font-size:15px}
+.age small{font-size:.75rem}
+.age .denied{display:none}
+@media(prefers-reduced-motion:reduce){.neon-title,.marquee .bulbs,.status.on i,.scroll-cue{animation:none}.machine{opacity:1;transform:none}}
+@media(max-width:1024px){
+ .site-header{padding:20px 24px}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav{position:fixed;inset:0;background:rgba(0,0,0,.96);flex-direction:column;justify-content:flex-start;padding:100px 24px 40px;display:none;overflow:auto}
+ .nav.open{display:flex}
+ .nav>ul{flex-direction:column;align-items:center}
+ .sub{position:static;opacity:1;visibility:visible;transform:none;background:none;display:none;text-align:center}
+ .has-sub.open .sub{display:block}
+ .site-header>.social{display:none}
+ .menu-toggle{position:relative;z-index:60}
+ .machines{grid-template-columns:repeat(2,1fr)}
+ .more-grid,.cta{grid-template-columns:1fr}
+ .cta .photo{min-height:340px}
+ .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:767px){
+ .logo img{width:96px}
+ .hero{padding:170px 18px 100px}
+ .score{gap:10px;padding:12px 14px}
+ .score b{font-size:15px;min-width:120px}
+ .lineup{padding:30px 16px 70px}
+ .machines{grid-template-columns:1fr}
+ .more{padding:0 16px 70px}
+ .game{flex-direction:column;text-align:center}
+ .cta .text{padding:60px 24px;text-align:center;align-items:center}
+ .cta hr{margin-left:auto;margin-right:auto}
+ .cta .btns{justify-content:center}
+ .foot{grid-template-columns:1fr;text-align:center}
+ .foot .logo img{margin:0 auto}
+ .foot .social{justify-content:center}
+ .age .pic{display:none}
+ .age .card{height:auto}
+}
