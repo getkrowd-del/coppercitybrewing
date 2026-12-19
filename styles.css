@@ -35,7 +35,7 @@ img{max-width:100%;display:block}
 .hero-inner{position:relative;z-index:2;max-width:1200px;width:100%}
 .hero h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(38px,8vw,110px);line-height:1;margin-bottom:20px}
 .hero .ctas{display:flex;gap:30px;flex-wrap:wrap}
-.tiles{background:#ebebeb url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/rocky-wall-1920w.png) repeat center;padding:75px 40px}
+.tiles{background:#ebebeb url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/rocky-wall-1920w.png) repeat center;padding:75px 40px}
 .tile-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .tile{position:relative;aspect-ratio:1;overflow:hidden;display:block;text-decoration:none}
 .tile .img{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s}
@@ -43,19 +43,19 @@ img{max-width:100%;display:block}
 .tile .cap{position:absolute;inset:0;display:flex;align-items:flex-end;padding:22px;background:linear-gradient(to top,rgba(26,27,31,.75),rgba(26,27,31,.15))}
 .tile h3{font-family:var(--serif);font-weight:400;font-size:25px;text-transform:uppercase;color:#fff}
 .story{display:grid;grid-template-columns:1fr 1fr}
-.story .text{background:#2a1d14 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/dark-wood-1920w.png) center/cover;color:#fff;padding:90px 60px}
+.story .text{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) center/cover;color:#fff;padding:90px 60px}
 .story h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4vw,52px);line-height:1.1}
 .story hr{border:0;border-top:2px solid grey;margin:24px 0}
 .story p{margin-bottom:20px;font-size:16px}
 .story .btns{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-top:20px}
 .story .btns .btn{min-width:260px}
-.story .photo{background:url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/68195CCBC_POI-Big_Table-1920w.jpg) center/cover;min-height:420px}
-.brews{background:url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/rocky-wall-1920w.png) repeat center;padding:75px 40px;text-align:center}
+.story .photo{background:url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/68195CCBC_POI-Big_Table-1920w.jpg) center/cover;min-height:420px}
+.brews{background:url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/rocky-wall-1920w.png) repeat center;padding:75px 40px;text-align:center}
 .brews h2{font-family:var(--serif);font-weight:400;font-size:40px;color:var(--copper);margin-bottom:40px}
 .brew-grid{max-width:1200px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(5,1fr)}
 .brew-grid div{aspect-ratio:1;background-size:cover;background-position:center;overflow:hidden}
 .form-msg{color:#fff;margin-top:12px;display:none}
-footer{background:#2a1d14 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px}
+footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px}
 .foot{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.5fr 2fr;gap:40px;align-items:start}
 .foot .logo img{width:170px}
 .foot h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:16px;letter-spacing:.04em}
@@ -75,7 +75,7 @@ footer{background:#2a1d14 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi
 .age .card{display:flex;width:960px;max-width:95%;height:25rem;background:#fff;border-radius:10px;overflow:hidden}
 .age .txt{flex:1;padding:2em;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#1e2021}
 .age h3{font-family:var(--serif);font-size:26px;font-weight:400;margin-bottom:10px}
-.age .pic{flex:1;background:#e8e9e9 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/662475243_1278505557714097_8689622278060296995_n.jpg) center/cover}
+.age .pic{flex:1;background:#e8e9e9 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/662475243_1278505557714097_8689622278060296995_n.jpg) center/cover}
 .age .choices{margin:18px 0}
 .age .choices button{background:var(--copper);color:#fefbf2;border:0;padding:.8em 1.5em;border-radius:5px;margin:.4em .3em;font-weight:700;font-family:inherit;cursor:pointer;font-size:15px}
 .age small{font-size:.75rem}
