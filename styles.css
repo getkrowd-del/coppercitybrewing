@@ -1,0 +1,113 @@
+:root{--white:#fff;--grey:#d3d3d3;--copper:#975f35;--copper-dk:#663a1c;--black:#000;--ink:#1a1b1f;--serif:"Droid Serif","PT Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--black);font-size:16px;line-height:1.5;background:#fff}
+body.locked{overflow:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:200px;padding:16px 28px;background:linear-gradient(0deg,var(--copper-dk) 0%,var(--copper) 100%);color:#fff;text-decoration:none;font-size:18px;border-radius:1px;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:50;padding:20px 40px;display:flex;align-items:center;gap:24px}
+.logo img{width:138px;height:auto}
+.nav{flex:1;display:flex;justify-content:center}
+.nav>ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.nav li{position:relative}
+.nav a,.nav button{display:block;padding:8px 15px;color:#fff;text-decoration:none;font-size:18px;letter-spacing:.03em;background:none;border:0;font-family:inherit;cursor:pointer;white-space:nowrap}
+.nav>ul>li>a span,.nav>ul>li>button span{position:relative;padding-bottom:4px}
+.nav>ul>li>a span:after,.nav>ul>li>button span:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav>ul>li>a:hover span:after,.nav>ul>li>a[aria-current] span:after{transform:scaleX(1)}
+.nav .caret{display:inline-block;width:8px;height:8px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(45deg);margin:0 0 4px 10px}
+.sub{list-style:none;position:absolute;top:100%;right:0;min-width:220px;background:#000;opacity:0;visibility:hidden;transform:translateY(-10px);transition:.2s}
+.has-sub:hover .sub,.has-sub:focus-within .sub,.has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+.sub li+li{border-top:1px solid #333}
+.sub a{padding:14px 18px}
+.sub a:hover{background:var(--copper)}
+.social{display:flex;gap:14px;align-items:center}
+.social a{display:flex;width:25px;height:25px;color:#fff;opacity:.95}
+.social a:hover{opacity:1;color:var(--grey)}
+.social svg{width:20px;height:20px;fill:currentColor;margin:auto}
+.menu-toggle{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:400px 40px 90px;color:#fff;overflow:hidden;background:#000}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease-in-out}
+.hero .slide.active{opacity:1}
+.hero:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.hero-inner{position:relative;z-index:2;max-width:1200px;width:100%}
+.hero h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(38px,8vw,110px);line-height:1;margin-bottom:20px}
+.hero .ctas{display:flex;gap:30px;flex-wrap:wrap}
+.tiles{background:#ebebeb url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/rocky-wall-1920w.png) repeat center;padding:75px 40px}
+.tile-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.tile{position:relative;aspect-ratio:1;overflow:hidden;display:block;text-decoration:none}
+.tile .img{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s}
+.tile:hover .img{transform:scale(1.08)}
+.tile .cap{position:absolute;inset:0;display:flex;align-items:flex-end;padding:22px;background:linear-gradient(to top,rgba(26,27,31,.75),rgba(26,27,31,.15))}
+.tile h3{font-family:var(--serif);font-weight:400;font-size:25px;text-transform:uppercase;color:#fff}
+.story{display:grid;grid-template-columns:1fr 1fr}
+.story .text{background:#2a1d14 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/dark-wood-1920w.png) center/cover;color:#fff;padding:90px 60px}
+.story h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4vw,52px);line-height:1.1}
+.story hr{border:0;border-top:2px solid grey;margin:24px 0}
+.story p{margin-bottom:20px;font-size:16px}
+.story .btns{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-top:20px}
+.story .btns .btn{min-width:260px}
+.story .photo{background:url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/68195CCBC_POI-Big_Table-1920w.jpg) center/cover;min-height:420px}
+.brews{background:url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/rocky-wall-1920w.png) repeat center;padding:75px 40px;text-align:center}
+.brews h2{font-family:var(--serif);font-weight:400;font-size:40px;color:var(--copper);margin-bottom:40px}
+.brew-grid{max-width:1200px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(5,1fr)}
+.brew-grid div{aspect-ratio:1;background-size:cover;background-position:center;overflow:hidden}
+.form-msg{color:#fff;margin-top:12px;display:none}
+footer{background:#2a1d14 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/opt/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px}
+.foot{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.5fr 2fr;gap:40px;align-items:start}
+.foot .logo img{width:170px}
+.foot h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:16px;letter-spacing:.04em}
+.foot p{margin-bottom:12px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot .social{margin-top:14px}
+.foot strong{display:block}
+.foot-form input,.foot-form textarea,.foot-form select{width:100%;background:#fff;color:#000;border:0;border-bottom:1px solid #fff;font:inherit;padding:10px;margin-bottom:12px}
+.foot-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.foot-form label{font-size:14px;display:block;margin-bottom:4px}
+.foot-form textarea{min-height:90px;resize:vertical}
+.foot-form button{border:0;font-family:inherit;cursor:pointer}
+.credit{font-size:12px;margin-top:20px;opacity:.9}
+.age{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.age.show{display:flex}
+.age .card{display:flex;width:960px;max-width:95%;height:25rem;background:#fff;border-radius:10px;overflow:hidden}
+.age .txt{flex:1;padding:2em;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#1e2021}
+.age h3{font-family:var(--serif);font-size:26px;font-weight:400;margin-bottom:10px}
+.age .pic{flex:1;background:#e8e9e9 url(https://irp.cdn-website.com/18c3db89/dms3rep/multi/662475243_1278505557714097_8689622278060296995_n.jpg) center/cover}
+.age .choices{margin:18px 0}
+.age .choices button{background:var(--copper);color:#fefbf2;border:0;padding:.8em 1.5em;border-radius:5px;margin:.4em .3em;font-weight:700;font-family:inherit;cursor:pointer;font-size:15px}
+.age small{font-size:.75rem}
+.age .denied{display:none}
+@media(max-width:1024px){
+ .site-header{padding:20px 24px}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav{position:fixed;inset:0;background:rgba(0,0,0,.96);flex-direction:column;justify-content:flex-start;padding:100px 24px 40px;display:none;overflow:auto}
+ .nav.open{display:flex}
+ .nav>ul{flex-direction:column;align-items:center}
+ .sub{position:static;opacity:1;visibility:visible;transform:none;background:none;display:none;text-align:center}
+ .has-sub.open .sub{display:block}
+ .site-header>.social{display:none}
+ .menu-toggle{position:relative;z-index:60}
+ .tile-grid{grid-template-columns:repeat(2,1fr)}
+ .brew-grid{grid-template-columns:repeat(3,1fr)}
+ .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:767px){
+ .logo img{width:96px}
+ .hero{padding:260px 20px 60px;text-align:center}
+ .hero .ctas{justify-content:center}
+ .tiles,.brews{padding:50px 20px}
+ .tile-grid{grid-template-columns:1fr}
+ .tile .cap{justify-content:center}
+ .brew-grid{grid-template-columns:repeat(2,1fr)}
+ .story{grid-template-columns:1fr}
+ .story .text{padding:60px 24px;text-align:center}
+ .story .btns{align-items:center}
+ .foot{grid-template-columns:1fr;text-align:center}
+ .foot .logo img{margin:0 auto}
+ .foot .social{justify-content:center}
+ .age .pic{display:none}
+ .age .card{height:auto}
+}
