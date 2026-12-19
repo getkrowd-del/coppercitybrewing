@@ -55,6 +55,9 @@ img{max-width:100%;display:block}
 .brew-grid{max-width:1200px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(5,1fr)}
 .brew-grid div{aspect-ratio:1;background-size:cover;background-position:center;overflow:hidden}
 .form-msg{color:#fff;margin-top:12px;display:none}
+.form-msg.err{color:#ffb4a2}
+.foot-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.foot-form button:disabled{opacity:.7;cursor:wait}
 footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px}
 .foot{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.5fr 2fr;gap:40px;align-items:start}
 .foot .logo img{width:170px}
