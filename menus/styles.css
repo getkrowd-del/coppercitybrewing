@@ -31,7 +31,7 @@ img{max-width:100%;display:block}
 .menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
 
 /* Banner */
-.banner{position:relative;min-height:620px;display:flex;align-items:flex-end;padding:220px 40px 70px;color:#fff;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/588556504_1175574128007241_5947229553657713526_n-1920w.jpg) center/cover no-repeat}
+.banner{position:relative;min-height:620px;display:flex;align-items:flex-end;padding:220px 40px 70px;color:#fff;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/588556504_1175574128007241_5947229553657713526_n-1920w.png) center/cover no-repeat}
 .banner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,.85) 100%)}
 .banner-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
 .eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:14px;color:var(--copper-lt);margin-bottom:14px}
