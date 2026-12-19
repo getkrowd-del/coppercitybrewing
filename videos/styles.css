@@ -88,25 +88,24 @@ footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/cooperc
 
 /* Mascot chat */
 .ccb-bot{position:fixed;right:22px;bottom:22px;z-index:900;font-family:var(--sans)}
-.ccb-mascot{position:relative;display:block;width:104px;height:104px;padding:0;border:0;border-radius:50%;cursor:pointer;background:#e6e6e6;box-shadow:0 0 0 4px #975f35,0 12px 30px rgba(0,0,0,.45);overflow:hidden;transition:transform .2s;animation:bob 3.2s ease-in-out infinite}
+.ccb-mascot{position:relative;display:block;width:130px;height:117px;padding:0;border:0;border-radius:0;cursor:pointer;background:transparent;box-shadow:none;overflow:visible;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45));transition:transform .2s;animation:bob 3.2s ease-in-out infinite}
 .ccb-mascot:hover{transform:scale(1.06)}
-.ccb-mascot img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-.ccb-mascot .dot{position:absolute;top:8px;right:10px;width:16px;height:16px;border-radius:50%;background:#2ecc71;border:3px solid #fff}
+.ccb-mascot img{width:100%;height:100%;object-fit:contain}
 @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
-.ccb-bubble{position:absolute;right:20px;bottom:128px;width:290px;padding:18px 38px 18px 20px;border-radius:16px;background:#1b1410;color:#fff;border:2px solid #c98a55;box-shadow:0 14px 36px rgba(0,0,0,.4);font-size:15px;line-height:1.6;cursor:pointer;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;pointer-events:none;transition:opacity .35s,transform .35s}
+.ccb-bubble{position:absolute;right:20px;bottom:136px;width:290px;padding:18px 38px 18px 20px;border-radius:16px;background:#1b1410;color:#fff;border:2px solid #c98a55;box-shadow:0 14px 36px rgba(0,0,0,.4);font-size:15px;line-height:1.6;cursor:pointer;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;pointer-events:none;transition:opacity .35s,transform .35s}
 .ccb-bubble.show{opacity:1;transform:none;pointer-events:auto}
 .ccb-bubble:after{content:"";position:absolute;right:38px;bottom:-11px;width:18px;height:18px;background:#1b1410;border-right:2px solid #c98a55;border-bottom:2px solid #c98a55;transform:rotate(45deg)}
 .ccb-bubble b{color:#e0a46e}
 .ccb-bubble .x{position:absolute;top:8px;right:8px;width:26px;height:26px;border:0;background:none;color:#bbb;font-size:22px;line-height:1;cursor:pointer}
 .ccb-bubble .x:hover{color:#fff}
-.ccb-panel{position:absolute;right:0;bottom:124px;width:390px;height:600px;max-height:calc(100vh - 160px);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45);border:2px solid #975f35;display:none;flex-direction:column}
+.ccb-panel{position:absolute;right:0;bottom:132px;width:390px;height:600px;max-height:calc(100vh - 160px);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45);border:2px solid #975f35;display:none;flex-direction:column}
 .ccb-panel.open{display:flex}
 .ccb-panel .ccb-x{position:absolute;top:10px;left:10px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:rgba(0,0,0,.28);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .ccb-panel iframe{flex:1;width:100%;border:0}
 @media(prefers-reduced-motion:reduce){.ccb-mascot{animation:none}}
 @media(max-width:600px){
  .ccb-bot{right:14px;bottom:14px}
- .ccb-mascot{width:84px;height:84px}
+ .ccb-mascot{width:100px;height:90px}
  .ccb-bubble{bottom:104px;right:6px;width:min(280px,calc(100vw - 40px))}
  .ccb-panel{position:fixed;inset:0;width:auto;height:auto;max-height:none;border-radius:0;border:0;z-index:950}
 }
