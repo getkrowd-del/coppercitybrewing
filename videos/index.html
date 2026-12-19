@@ -382,7 +382,7 @@
           <span class="notch"></span>
           <video id="vid" controls playsinline preload="metadata" poster="https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/p6fAqOyPRvaft4ORHFFT_82f75d5571b544aba893b67631be119c.v2.0000000.jpg">
             <source src="https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/p6fAqOyPRvaft4ORHFFT_82f75d5571b544aba893b67631be119c-v.mp4" type="video/mp4">
-            <source src="https://vid.cdn-website.com/18c3db89/videos/p6fAqOyPRvaft4ORHFFT_82f75d5571b544aba893b67631be119c-v.mp4" type="video/mp4">
+
           </video>
           <button class="play" type="button" aria-label="Play video"><span class="circle"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span><span class="cap">Tap to play</span></button>
         </div>
@@ -480,7 +480,7 @@ document.addEventListener('click',function(){document.querySelectorAll('.has-sub
 (function(){var g=document.getElementById('ageGate');if(document.cookie.indexOf('ccb_age_verif=1')===-1){g.classList.add('show');document.body.classList.add('locked');}
 document.getElementById('ageYes').onclick=function(){var d=new Date();d.setDate(d.getDate()+30);document.cookie='ccb_age_verif=1; expires='+d.toUTCString()+'; path=/';g.classList.remove('show');document.body.classList.remove('locked');document.dispatchEvent(new Event('ccb:age-ok'));};
 document.getElementById('ageNo').onclick=function(){g.querySelector('.ask').style.display='none';g.querySelector('.denied').style.display='block';};})();
-(function(){var p=document.getElementById('player'),v=document.getElementById('vid'),b=p.querySelector('.play');var pi=new Image();pi.onerror=function(){v.poster='https://irp.cdn-website.com/18c3db89/dms3rep/multi/p6fAqOyPRvaft4ORHFFT_82f75d5571b544aba893b67631be119c.v2.0000000.jpg';};pi.src=v.poster;
+(function(){var p=document.getElementById('player'),v=document.getElementById('vid'),b=p.querySelector('.play');
 b.addEventListener('click',function(){p.classList.add('playing');v.play().catch(function(){});});
 v.addEventListener('play',function(){p.classList.add('playing');});})();
 (function(){
