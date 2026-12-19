@@ -49,7 +49,7 @@ img{max-width:100%;display:block}
 .story p{margin-bottom:20px;font-size:16px}
 .story .btns{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-top:20px}
 .story .btns .btn{min-width:260px}
-.story .photo{background:url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/68195CCBC_POI-Big_Table-1920w.jpg) center/cover;min-height:420px}
+.story .photo{background:url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/68195CCBC_POI-Big_Table-1920w.png) center/cover;min-height:420px}
 .brews{background:url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/rocky-wall-1920w.png) repeat center;padding:75px 40px;text-align:center}
 .brews h2{font-family:var(--serif);font-weight:400;font-size:40px;color:var(--copper);margin-bottom:40px}
 .brew-grid{max-width:1200px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(5,1fr)}
