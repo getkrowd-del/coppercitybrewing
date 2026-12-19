@@ -519,5 +519,44 @@ tick();setInterval(tick,30000);
 }).catch(function(){nextEl.textContent='See our events on Facebook';empty('We couldn\'t load the calendar right now');});
 })();
 </script>
+<script id="ccb-mascot-chat">
+/* Copper City mascot chat launcher - Krowd agent 1817120 */
+(function(){
+if(document.getElementById('ccbBot'))return;
+var GIF='https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/Copper%20Mascot%20Beer%20Pour%20Animation.gif',CHAT='https://ai.getkrowd.com/agents/1817120';
+var css='.ccb-bot{position:fixed;right:22px;bottom:22px;z-index:900;font-family:"DM Sans",Arial,sans-serif;line-height:1.5}'+
+'.ccb-mascot{position:relative;display:block;width:130px;height:117px;padding:0;margin:0;border:0;border-radius:0;cursor:pointer;background:transparent;box-shadow:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45));transition:transform .2s;animation:ccbBob 3.2s ease-in-out infinite}'+
+'.ccb-mascot:hover{transform:scale(1.06)}.ccb-mascot img{width:100%;height:100%;object-fit:contain;display:block}'+
+'@keyframes ccbBob{0%,100%{translate:0 0}50%{translate:0 -6px}}'+
+'.ccb-bubble{position:absolute;right:20px;bottom:136px;width:230px;padding:14px 34px 14px 16px;border-radius:16px;background:#1b1410;color:#fff;border:2px solid #c98a55;box-shadow:0 14px 36px rgba(0,0,0,.4);font-size:15px;line-height:1.5;text-align:left;cursor:pointer;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;pointer-events:none;transition:opacity .35s,transform .35s}'+
+'.ccb-bubble.show{opacity:1;transform:none;pointer-events:auto}'+
+'.ccb-bubble:after{content:"";position:absolute;right:38px;bottom:-11px;width:18px;height:18px;background:#1b1410;border-right:2px solid #c98a55;border-bottom:2px solid #c98a55;transform:rotate(45deg)}'+
+'.ccb-bubble b{color:#e0a46e}.ccb-bubble .ccb-bx{position:absolute;top:6px;right:6px;width:26px;height:26px;padding:0;border:0;background:none;color:#bbb;font-size:22px;line-height:1;cursor:pointer}.ccb-bubble .ccb-bx:hover{color:#fff}'+
+'.ccb-panel{position:absolute;right:0;bottom:132px;width:390px;height:600px;max-height:calc(100vh - 160px);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45);border:2px solid #975f35;display:none;flex-direction:column}'+
+'.ccb-panel.open{display:flex}.ccb-panel iframe{flex:1;width:100%;border:0}'+
+'.ccb-panel .ccb-x{position:absolute;top:10px;left:10px;z-index:2;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.28);color:#fff;font-size:22px;line-height:1;cursor:pointer}'+
+'@media(prefers-reduced-motion:reduce){.ccb-mascot{animation:none}}'+
+'@media(max-width:600px){.ccb-bot{right:12px;bottom:12px}.ccb-mascot{width:100px;height:90px}.ccb-bubble{bottom:108px;right:6px}.ccb-panel{position:fixed;inset:0;width:auto;height:auto;max-height:none;border-radius:0;border:0;z-index:950}}';
+var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+var bot=document.createElement('div');bot.className='ccb-bot';bot.id='ccbBot';
+bot.innerHTML='<div class="ccb-bubble" role="button" tabindex="0" aria-label="Open chat"><button class="ccb-bx" type="button" aria-label="Dismiss">&times;</button>&#128075; Hey! Ask me <b>what&#39;s on tap</b> or what&#39;s happening this week.</div>'+
+'<div class="ccb-panel" role="dialog" aria-label="Chat with Copper City Brewing"><button type="button" class="ccb-x" aria-label="Close chat">&times;</button></div>'+
+'<button class="ccb-mascot" type="button" aria-label="Chat with Copper City Brewing" aria-expanded="false"><img src="'+GIF+'" alt="Copper City Brewing mascot pouring a beer"></button>';
+document.body.appendChild(bot);
+var bubble=bot.querySelector('.ccb-bubble'),bx=bot.querySelector('.ccb-bx'),panel=bot.querySelector('.ccb-panel'),closeB=bot.querySelector('.ccb-x'),mascot=bot.querySelector('.ccb-mascot'),loaded=false;
+function seen(v){try{if(v)sessionStorage.setItem('ccb_bubble_seen','1');return sessionStorage.getItem('ccb_bubble_seen');}catch(e){return null;}}
+function hideB(){bubble.classList.remove('show');}
+function open(){if(!loaded){var f=document.createElement('iframe');f.src=CHAT;f.title='Copper City Brewing chat';f.allow='microphone; clipboard-write';panel.appendChild(f);loaded=true;}panel.classList.add('open');mascot.setAttribute('aria-expanded','true');hideB();seen(1);}
+function close(){panel.classList.remove('open');mascot.setAttribute('aria-expanded','false');}
+mascot.addEventListener('click',function(){panel.classList.contains('open')?close():open();});
+closeB.addEventListener('click',close);
+bubble.addEventListener('click',function(e){if(e.target===bx)return;open();});
+bubble.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+bx.addEventListener('click',function(e){e.stopPropagation();hideB();seen(1);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+function showLater(){if(seen())return;setTimeout(function(){if(!panel.classList.contains('open'))bubble.classList.add('show');},2500);}
+if(document.cookie.indexOf('ccb_age_verif=1')!==-1){showLater();}else{var y=document.getElementById('ageYes');if(y)y.addEventListener('click',showLater);else showLater();}
+})();
+</script>
 </body>
 </html>
