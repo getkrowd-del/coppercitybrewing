@@ -1,0 +1,153 @@
+:root{--white:#fff;--grey:#d3d3d3;--copper:#975f35;--copper-dk:#663a1c;--copper-lt:#c98a55;--black:#000;--serif:"Droid Serif","PT Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--black);font-size:16px;line-height:1.5;background:#fff}
+body.locked{overflow:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:200px;padding:16px 28px;background:linear-gradient(0deg,var(--copper-dk) 0%,var(--copper) 100%);color:#fff;text-decoration:none;font-size:18px;border-radius:1px;border:0;font-family:inherit;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.6)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:50;padding:20px 40px;display:flex;align-items:center;gap:24px}
+.logo img{width:138px;height:auto}
+.nav{flex:1;display:flex;justify-content:center}
+.nav>ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.nav li{position:relative}
+.nav a,.nav button{display:block;padding:8px 15px;color:#fff;text-decoration:none;font-size:18px;letter-spacing:.03em;background:none;border:0;font-family:inherit;cursor:pointer;white-space:nowrap}
+.nav>ul>li>a span,.nav>ul>li>button span{position:relative;padding-bottom:4px}
+.nav>ul>li>a span:after,.nav>ul>li>button span:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav>ul>li>a:hover span:after,.nav>ul>li>a[aria-current] span:after{transform:scaleX(1)}
+.nav .caret{display:inline-block;width:8px;height:8px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(45deg);margin:0 0 4px 10px}
+.sub{list-style:none;position:absolute;top:100%;right:0;min-width:220px;background:#000;opacity:0;visibility:hidden;transform:translateY(-10px);transition:.2s}
+.has-sub:hover .sub,.has-sub:focus-within .sub,.has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+.sub li+li{border-top:1px solid #333}
+.sub a{padding:14px 18px}
+.sub a:hover,.sub a[aria-current]{background:var(--copper)}
+.social{display:flex;gap:14px;align-items:center}
+.social a{display:flex;width:25px;height:25px;color:#fff;opacity:.95}
+.social a:hover{opacity:1;color:var(--grey)}
+.social svg{width:20px;height:20px;fill:currentColor;margin:auto}
+.menu-toggle{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
+
+/* Banner */
+.banner{position:relative;min-height:560px;display:flex;align-items:flex-end;padding:220px 40px 80px;color:#fff;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/593878458_1182118154019505_328132284818569548_n-1920w.jpg) center/cover no-repeat}
+.banner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,.92) 100%)}
+.banner-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:14px;color:var(--copper-lt);margin-bottom:14px}
+.banner h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(48px,9vw,120px);line-height:1}
+.banner p.lead{max-width:600px;margin-top:16px;font-size:19px;color:#eee}
+
+/* Theater */
+.theater{position:relative;background:#120c08 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) repeat;color:#fff;padding:100px 40px;overflow:hidden}
+.theater:before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-20%,-50%);background:radial-gradient(circle,rgba(201,138,85,.28) 0%,rgba(201,138,85,0) 60%);pointer-events:none}
+.th-wrap{position:relative;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:70px;align-items:center}
+.th-text h2{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(34px,4.5vw,54px);line-height:1.05}
+.th-text hr{border:0;border-top:3px solid var(--copper);width:300px;max-width:100%;margin:20px 0 24px}
+.th-text p{color:#e6dbd1;font-size:18px;max-width:480px;margin-bottom:26px}
+.th-text .btns{display:flex;flex-wrap:wrap;gap:14px}
+.phone{position:relative;width:340px;max-width:100%;padding:14px;border-radius:44px;background:linear-gradient(150deg,#d9a06c 0%,#975f35 35%,#4a2a14 100%);box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08) inset}
+.phone .screen{position:relative;border-radius:32px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.phone .notch{position:absolute;top:24px;left:50%;transform:translateX(-50%);width:90px;height:22px;border-radius:12px;background:#000;z-index:3;pointer-events:none}
+.play{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 100%);border:0;cursor:pointer;color:#fff;font-family:inherit}
+.play .circle{width:86px;height:86px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(151,95,53,.92);box-shadow:0 0 0 10px rgba(201,138,85,.25);transition:transform .2s}
+.play:hover .circle{transform:scale(1.08)}
+.play svg{width:34px;height:34px;fill:#fff;margin-left:6px}
+.play .cap{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:14px;letter-spacing:.15em;text-transform:uppercase}
+.playing .play{display:none}
+
+/* Coming soon */
+.soon{background:#ebebeb url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/rocky-wall-1920w.png) repeat center;padding:80px 40px;text-align:center}
+.soon h2{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(28px,3.6vw,42px);margin-bottom:10px}
+.soon p{font-size:18px;color:#333;max-width:560px;margin:0 auto 28px}
+.reel{display:flex;justify-content:center;gap:18px;margin:0 auto 34px;flex-wrap:wrap}
+.reel span{width:120px;aspect-ratio:9/16;border-radius:16px;background:repeating-linear-gradient(135deg,#ddd 0 10px,#e6e6e6 10px 20px);border:2px dashed #bbb;display:flex;align-items:center;justify-content:center;color:#999;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.soon .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+
+footer{background:#2a1d14 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/dark-wood-1920w.png) center/cover;color:#fff;padding:60px 40px 40px;border-top:1px solid rgba(255,255,255,.15)}
+.foot{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.5fr 2fr;gap:40px;align-items:start}
+.foot .logo img{width:170px}
+.foot h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:16px;letter-spacing:.04em}
+.foot p{margin-bottom:12px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot .social{margin-top:14px}
+.foot strong{display:block}
+.foot-form input,.foot-form textarea,.foot-form select{width:100%;background:#fff;color:#000;border:0;border-bottom:1px solid #fff;font:inherit;padding:10px;margin-bottom:12px}
+.foot-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.foot-form label{font-size:14px;display:block;margin-bottom:4px}
+.foot-form textarea{min-height:90px;resize:vertical}
+.foot-form button{border:0;font-family:inherit;cursor:pointer}
+.form-msg{color:#fff;margin-top:12px;display:none}
+.form-msg.err{color:#ffb4a2}
+.foot-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.foot-form button:disabled{opacity:.7;cursor:wait}
+.credit{font-size:12px;margin-top:20px;opacity:.9}
+
+/* Mascot chat */
+.ccb-bot{position:fixed;right:22px;bottom:22px;z-index:900;font-family:var(--sans)}
+.ccb-mascot{position:relative;display:block;width:104px;height:104px;padding:0;border:0;border-radius:50%;cursor:pointer;background:#e6e6e6;box-shadow:0 0 0 4px #975f35,0 12px 30px rgba(0,0,0,.45);overflow:hidden;transition:transform .2s;animation:bob 3.2s ease-in-out infinite}
+.ccb-mascot:hover{transform:scale(1.06)}
+.ccb-mascot img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.ccb-mascot .dot{position:absolute;top:8px;right:10px;width:16px;height:16px;border-radius:50%;background:#2ecc71;border:3px solid #fff}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.ccb-bubble{position:absolute;right:20px;bottom:128px;width:290px;padding:18px 38px 18px 20px;border-radius:16px;background:#1b1410;color:#fff;border:2px solid #c98a55;box-shadow:0 14px 36px rgba(0,0,0,.4);font-size:15px;line-height:1.6;cursor:pointer;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;pointer-events:none;transition:opacity .35s,transform .35s}
+.ccb-bubble.show{opacity:1;transform:none;pointer-events:auto}
+.ccb-bubble:after{content:"";position:absolute;right:38px;bottom:-11px;width:18px;height:18px;background:#1b1410;border-right:2px solid #c98a55;border-bottom:2px solid #c98a55;transform:rotate(45deg)}
+.ccb-bubble b{color:#e0a46e}
+.ccb-bubble .x{position:absolute;top:8px;right:8px;width:26px;height:26px;border:0;background:none;color:#bbb;font-size:22px;line-height:1;cursor:pointer}
+.ccb-bubble .x:hover{color:#fff}
+.ccb-panel{position:absolute;right:0;bottom:124px;width:390px;height:600px;max-height:calc(100vh - 160px);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45);border:2px solid #975f35;display:none;flex-direction:column}
+.ccb-panel.open{display:flex}
+.ccb-panel .ccb-x{position:absolute;top:10px;left:10px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:rgba(0,0,0,.28);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.ccb-panel iframe{flex:1;width:100%;border:0}
+@media(prefers-reduced-motion:reduce){.ccb-mascot{animation:none}}
+@media(max-width:600px){
+ .ccb-bot{right:14px;bottom:14px}
+ .ccb-mascot{width:84px;height:84px}
+ .ccb-bubble{bottom:104px;right:6px;width:min(280px,calc(100vw - 40px))}
+ .ccb-panel{position:fixed;inset:0;width:auto;height:auto;max-height:none;border-radius:0;border:0;z-index:950}
+}
+
+.age{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.age.show{display:flex}
+.age .card2{display:flex;width:960px;max-width:95%;height:25rem;background:#fff;border-radius:10px;overflow:hidden}
+.age .txt{flex:1;padding:2em;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#1e2021}
+.age h3{font-family:var(--serif);font-size:26px;font-weight:400;margin-bottom:10px}
+.age .pic{flex:1;background:#e8e9e9 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/662475243_1278505557714097_8689622278060296995_n.jpg) center/cover}
+.age .choices{margin:18px 0}
+.age .choices button{background:var(--copper);color:#fefbf2;border:0;padding:.8em 1.5em;border-radius:5px;margin:.4em .3em;font-weight:700;font-family:inherit;cursor:pointer;font-size:15px}
+.age small{font-size:.75rem}
+.age .denied{display:none}
+@media(max-width:1024px){
+ .site-header{padding:20px 24px}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav{position:fixed;inset:0;background:rgba(0,0,0,.96);flex-direction:column;justify-content:flex-start;padding:100px 24px 40px;display:none;overflow:auto}
+ .nav.open{display:flex}
+ .nav>ul{flex-direction:column;align-items:center}
+ .sub{position:static;opacity:1;visibility:visible;transform:none;background:none;display:none;text-align:center}
+ .has-sub.open .sub{display:block}
+ .site-header>.social{display:none}
+ .menu-toggle{position:relative;z-index:60}
+ .th-wrap{grid-template-columns:1fr;gap:50px;justify-items:center;text-align:center}
+ .th-text hr{margin-left:auto;margin-right:auto}
+ .th-text p{margin-left:auto;margin-right:auto}
+ .th-text .btns{justify-content:center}
+ .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:767px){
+ .logo img{width:96px}
+ .banner{min-height:480px;padding:180px 20px 56px;text-align:center}
+ .banner p.lead{margin-left:auto;margin-right:auto}
+ .theater{padding:70px 20px}
+ .phone{width:300px}
+ .soon{padding:60px 20px}
+ .reel span{width:90px}
+ .foot{grid-template-columns:1fr;text-align:center}
+ .foot .logo img{margin:0 auto}
+ .foot .social{justify-content:center}
+ .age .pic{display:none}
+ .age .card2{height:auto}
+}
