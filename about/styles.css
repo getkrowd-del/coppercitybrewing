@@ -28,7 +28,7 @@ img{max-width:100%;display:block}
 .social svg{width:20px;height:20px;fill:currentColor;margin:auto}
 .menu-toggle{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
 .menu-toggle span{display:block;width:28px;height:2px;background:#fff;margin:6px 0}
-.banner{position:relative;min-height:560px;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/593878458_1182118154019505_328132284818569548_n-1920w.jpg) center/cover no-repeat}
+.banner{position:relative;min-height:560px;background:#000 url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/593878458_1182118154019505_328132284818569548_n-1920w.png) center/cover no-repeat}
 .banner:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
 .hours-loc{background:#ebebeb url(https://krowdimg.b-cdn.net/customer_images/coopercitybrewingco-romeny/rocky-wall-1920w.png) repeat center;padding:75px 40px;text-align:center}
 .hours-loc h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;color:var(--copper);font-size:50px;line-height:1.1;margin-bottom:24px}
