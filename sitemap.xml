@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://getkrowd-del.github.io/coppercitybrewing/about/</loc>
+    <lastmod>2026-12-20T00:42:42.819Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://getkrowd-del.github.io/coppercitybrewing/</loc>
-    <lastmod>2026-12-19T19:24:22.729Z</lastmod>
+    <lastmod>2026-12-19T20:26:00.092Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/coppercitybrewing/contact-us/</loc>
+    <lastmod>2026-12-19T20:25:08.462Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -36,18 +46,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://getkrowd-del.github.io/coppercitybrewing/contact-us/</loc>
-    <lastmod>2026-12-19T18:53:32.010Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://getkrowd-del.github.io/coppercitybrewing/host-an-event/</loc>
     <lastmod>2026-12-19T18:44:12.724Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/coppercitybrewing/about/</loc>
-    <lastmod>2026-12-19T18:43:47.041Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
